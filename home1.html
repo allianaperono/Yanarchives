@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yanarchives - Home</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="blog.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      .home-wrapper {
+        position: relative;
+        width: 50vw;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        padding: 10px;
+      }
+
+      /* Main Layout */
+      .main-content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        width: 100%;
+      }
+
+      .welcome-text-left {
+        font-family: "Great Vibes", cursive;
+        font-size: 5.5rem;
+        color: #1a1a1a;
+        line-height: 0.9;
+        text-align: right;
+      }
+
+      .welcome-text-left span {
+        display: block;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 2.2rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+        margin-top: 2px;
+      }
+
+
+      .central-perk-logo {
+        width: 500px;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .city-text-right {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 4rem;
+        font-weight: 900;
+        color: #1a1a1a;
+        letter-spacing: 1px;
+      }
+
+
+      .fountain-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+      }
+
+
+      .fountain-img {
+        width: 320px;
+        height: auto;
+        object-fit: contain;
+        transform: scale(1.6);
+      }
+      /*  MOBILE MEDIA  */
+    @media (max-width: 768px) {
+      html, body {
+        overflow-y: auto;
+      }
+
+      .home-wrapper {
+        justify-content: flex-start;
+        gap: 15px;
+        padding-top: 15px;
+      }
+
+      .image-tabs {
+        gap: 15px;
+      }
+
+      .image-tabs a {
+        width: 75px;
+      }
+
+      .image-tabs img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .image-tabs span {
+        font-size: 13px;
+      }
+
+      .hero-card {
+        padding: 20px 15px;
+        border-radius: 20px;
+        max-width: 95vw;
+      }
+
+      .main-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+      }
+
+      .welcome-text-left {
+        font-size: 3.8rem;
+        text-align: center;
+      }
+
+      .welcome-text-left span {
+        font-size: 1.5rem;
+      }
+
+      .central-perk-logo {
+        width: 120px;
+      }
+
+      .city-text-right {
+        font-size: 2.8rem;
+      }
+
+      .fountain-img {
+        width: 140px;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <header class="header-section">
+      <h1 class="site-title">Yanarchives</h1>
+      <p class="subtitle">
+        Friends is one of the most iconic sitcoms in television history. The
+        series follows six friends—Rachel, Ross, Monica, Chandler, Joey, and
+        Phoebe—as they navigate friendship, love, careers, family, and everyday
+        challenges in New York City. Across 10 seasons, the show delivers
+        unforgettable moments, hilarious situations, and meaningful lessons
+        about life and friendship. •.˚
+      </p>
+    </header>
+    <div class="image-tabs">
+        <a href="home1.html">
+          <img src="image/home_icon.png" alt="Home" />
+          <span>home</span>
+        </a>
+
+        <a href="blog1.html">
+          <img src="image/article_icon.png" alt="Article" />
+          <span>articles</span>
+        </a>
+
+        <a href="about.html">
+          <img src="image/about_icon.png" alt="About" />
+          <span>about</span>
+        </a>
+      </div>
+    <div class="home-wrapper">
+
+      <div class="main-content">
+        <div class="welcome-text-left">
+          Welcome
+          <span>TO</span>
+        </div>
+
+        <img
+          src="image/central.png"
+          alt="Central Perk Logo"
+          class="central-perk-logo"
+        />
+
+        <div class="city-text-right">City</div>
+      </div>
+
+      <div class="fountain-container">
+        <img
+          src="image/fountain.png"
+          alt="Friends Character Fountain"
+          class="fountain-img"
+        />
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yanarchives</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .intro-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      background: url('image/introbg.png') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .tv-container {
+      position: relative;
+      width: min(1250px, 95vw);
+      margin-top: -10px;
+    }
+
+    .tv-frame {
+      display: block;
+      width: 100%;
+      height: auto;
+      position: relative;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .tv-video {
+      position: absolute;
+      top: 20.5%;
+      left: 29.5%;
+      width: 41.5%;
+      height: 44.5%;
+      object-fit: fill;
+      border-radius: 16px;
+      z-index: 1;
+    }
+
+    .music-icon-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: #F4C430;
+      color: #6B4E71;
+      font-size: 1.3rem;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      z-index: 9999;
+    }
+
+    .music-icon-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .button-container {
+      position: absolute;
+      bottom: 25px;
+      display: flex;
+      gap: 15px;
+      z-index: 3;
+    }
+
+    .action-btn {
+      background-color: #F4C430;
+      color: #6B4E71;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 12px 28px;
+      border-radius: 25px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .action-btn:hover {
+      transform: scale(1.06);
+      background-color: #E0B020;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .music-icon-btn {
+        top: 15px;
+        right: 15px;
+        width: 42px;
+        height: 42px;
+      }
+
+      .action-btn {
+        font-size: 0.9rem;
+        padding: 10px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="intro-wrapper">
+
+    <button id="musicBtn" class="music-icon-btn" onclick="toggleAudio()" title="Toggle Audio">🔇</button>
+
+    <div class="tv-container">
+      <video id="introVideo" class="tv-video" autoplay muted loop playsinline>
+        <source src="video/friends.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <img src="image/tv.png" alt="Retro TV" class="tv-frame">
+    </div>
+
+    <div class="button-container">
+      <a href="home1.html" class="action-btn">Meet the Friends ☕</a>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleAudio() {
+      const video = document.getElementById('introVideo');
+      const btn = document.getElementById('musicBtn');
+
+      if (video.muted) {
+        video.muted = false;
+        video.play();
+        btn.innerHTML = '<img width="20" height="20" src="https://img.icons8.com/officexs/16/medium-volume.png" alt="medium-volume"/>';
+      } else {
+        video.muted = true;
+        btn.innerHTML = '<img width="20" height="20" src="https://img.icons8.com/officexs/16/no-audio.png" alt="no-audio"/>';
+      }
+    }
+  </script>
+
+</body>
+</html>

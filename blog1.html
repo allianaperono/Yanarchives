@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yanarchives - Articles</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Quicksand:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="blog.css" />
+  </head>
+  <body>
+    <header class="header-section">
+      <h1 class="site-title">Yanarchives</h1>
+      <p class="subtitle">
+        Friends is one of the most iconic sitcoms in television history. The
+        series follows six friends—Rachel, Ross, Monica, Chandler, Joey, and
+        Phoebe—as they navigate friendship, love, careers, family, and everyday
+        challenges in New York City. Across 10 seasons, the show delivers
+        unforgettable moments, hilarious situations, and meaningful lessons
+        about life and friendship. •.˚
+      </p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <div class="image-tabs">
+      <a href="home1.html">
+        <img src="image/home_icon.png" alt="Home" />
+        <span>home</span>
+      </a>
+
+      <a href="blog1.html">
+        <img src="image/article_icon.png" alt="Article" />
+        <span>articles</span>
+      </a>
+
+      <a href="about.html">
+        <img src="image/about_icon.png" alt="About" />
+        <span>about</span>
+      </a>
+    </div>
+
+    <!-- Main Container Card -->
+    <div class="main-container">
+      <!-- Left Aside-->
+      <aside class="left-sidebar">
+        <!-- Poll Widget -->
+        <div class="poll-widget">
+          <div class="poll-title">What TV show should I watch next? ✨</div>
+          <div id="poll-options">
+            <div class="poll-opt" onclick="castVote(0)">Young Sheldon</div>
+            <div class="poll-opt" onclick="castVote(1)">Dr. House</div>
+            <div class="poll-opt" onclick="castVote(2)">Modern Family</div>
+          </div>
+          <div id="poll-results" style="display: none">
+            <div class="res-bar-container">
+              <span>Young Sheldon</span>
+              <div class="res-bar" id="bar0"></div>
+              <span id="pct0"></span>
+            </div>
+            <div class="res-bar-container">
+              <span>Dr. House:</span>
+              <div class="res-bar" id="bar1"></div>
+              <span id="pct1"></span>
+            </div>
+            <div class="res-bar-container">
+              <span>Modern Family:</span>
+              <div class="res-bar" id="bar2"></div>
+              <span id="pct2"></span>
+            </div>
+            <button class="poll-reset-btn" onclick="resetPoll()">
+              Vote Again
+            </button>
+          </div>
+        </div>
+
+        <!-- Friends GIF Widget 1 -->
+        <div class="aside-card gif-card">
+          <div
+            style="
+              width: 100%;
+              height: 0;
+              padding-bottom: 84%;
+              position: relative;
+            "
+          >
+            <iframe
+              src="https://giphy.com/embed/VCQH03fW2hxus8ndEp"
+              width="100%"
+              height="100%"
+              style="position: absolute"
+              frameborder="0"
+              class="giphy-embed"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Friends GIF Widget 2 -->
+        <div class="aside-card gif-card">
+          <div
+            style="
+              width: 100%;
+              height: 0;
+              padding-bottom: 83%;
+              position: relative;
+            "
+          >
+            <iframe
+              src="https://giphy.com/embed/dWknHx8LmjvqCwdK1U"
+              width="100%"
+              height="100%"
+              style="position: absolute"
+              frameborder="0"
+              class="giphy-embed"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- YouTube Funny Clip Widget -->
+        <div class="aside-card video-card">
+          <h3>Funny Clip</h3>
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/S7EAFIHSrpk?si=wxEDSc7QxlQ4uH6Y"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Contents: 10 Season Favorite Episodes -->
+      <main class="main-feed">
+        <!-- Season 1 -->
+        <article class="post-card" id="season1">
+          <h2>Season 1 – The One Where It All Began</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Rachel arriving at Central Perk wearing her
+            wedding dress.</span
+          >
+
+          <img src="image/season1.png" alt="Season 1 Moment" class="post-media" />
+
+          <p>
+            One of my favorite moments in Season 1 is when Rachel Green runs
+            away from her wedding and suddenly appears at Central Perk wearing
+            her wedding dress. This scene is where everything begins. She
+            decides to leave her old life behind and starts a new journey with
+            Monica, Ross, Chandler, Joey, and Phoebe.
+          </p>
+          <p>
+            I love this moment because Rachel is brave enough to make a big
+            decision for herself, even though she does not know what will happen
+            next. It is also funny seeing how surprised everyone is when she
+            suddenly walks into the coffee shop.
+          </p>
+          <p>
+            This scene reminds me that sometimes life does not go according to
+            plan, but unexpected situations can lead us to wonderful experiences
+            and friendships. For me, this is the perfect beginning of a sitcom
+            that shows how important it is to have people who support and accept
+            us.
+          </p>
+        </article>
+
+        <!-- Season 2 -->
+        <article class="post-card" id="season2">
+          <h2>Season 2 – The One with Ross's New Girlfriend</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Ross and Rachel finally expressing their
+            feelings.</span
+          >
+
+          <video controls class="post-media">
+            <source src="video/season2.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+
+          <p>
+            My favorite part of Season 2 is watching Ross and Rachel slowly
+            develop their romantic relationship. Throughout the season, their
+            feelings become more obvious, even though they sometimes struggle to
+            understand each other.
+          </p>
+          <p>
+            I especially love the moments when they show jealousy and secretly
+            care about what the other person thinks. Their relationship is
+            entertaining because they have been friends for a long time, making
+            their romantic connection even more interesting.
+          </p>
+          <p>
+            What makes this season special for me is how it shows that love can
+            sometimes develop from friendship. It also reminds us that
+            expressing our feelings is important because keeping emotions inside
+            can create misunderstandings.
+          </p>
+        </article>
+
+        <!-- Season 3 -->
+        <article class="post-card" id="season3">
+          <h2>Season 3 – The One Where Ross and Rachel Take a Break</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Ross and Rachel's famous "We were on a break!"
+            argument.</span
+          >
+
+          <video controls class="post-media">
+            <source src="video/season3.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p>
+            Season 3 has many unforgettable scenes, but my favorite is
+            definitely Ross and Rachel's argument about taking a break from
+            their relationship. This moment became one of the most famous and
+            talked-about scenes in the entire series.
+          </p>
+          <p>
+            I find this scene both funny and frustrating because Ross and Rachel
+            have different understandings of what happened between them. Their
+            disagreement shows how jealousy, insecurity, and poor communication
+            can damage a relationship.
+          </p>
+          <p>
+            Even though the situation is serious, the way the characters react
+            makes it entertaining to watch. I think this season is relatable
+            because relationships are not always perfect. Sometimes, even people
+            who genuinely love each other make mistakes and hurt one another.
+            This moment teaches me that communication and trust are important in
+            every relationship.
+          </p>
+        </article>
+
+        <!-- Season 4 -->
+        <article class="post-card" id="season4">
+          <h2>Season 4 – The One with Ross's Wedding</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Ross accidentally saying Rachel's name during
+            his wedding.</span
+          >
+
+          <video controls class="post-media">
+            <source src="video/season4.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p>
+            My favorite moment in Season 4 happens during Ross and Emily's
+            wedding in London. Everyone expects the ceremony to be a happy and
+            romantic occasion, but things become extremely awkward when Ross
+            accidentally says Rachel's name instead of Emily's.
+          </p>
+          <p>
+            I was surprised by this moment because it happened so unexpectedly.
+            It was one of those scenes that made me laugh, feel shocked, and
+            wonder what would happen next.
+          </p>
+          <p>
+            I love how the show combines comedy and drama in one scene. It also
+            makes viewers realize that Ross still has complicated feelings about
+            Rachel. For me, this moment shows that unresolved feelings can
+            affect important decisions. It is also a reminder that being honest
+            with ourselves and others is important before making serious
+            commitments.
+          </p>
+        </article>
+
+        <!-- Season 5 -->
+        <article class="post-card" id="season5">
+          <h2>Season 5 – The One with All the Kissing</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Monica and Chandler's secret relationship being
+            discovered.</span
+          >
+
+          <img src="image/season5.png" alt="Season 5 Moment" class="post-media" />
+
+          <p>
+            One of my favorite storylines in Season 5 is Monica and Chandler's
+            relationship. At first, their romance is a secret, and they try
+            their best to hide it from their friends. However, keeping their
+            relationship private becomes harder as their feelings grow stronger.
+          </p>
+          <p>
+            I love watching their interactions because they are naturally funny
+            and sweet together. Their relationship is unexpected because viewers
+            initially see them as close friends rather than a romantic couple.
+          </p>
+          <p>
+            What makes this season special is that it proves a strong friendship
+            can become something deeper. Monica and Chandler understand each
+            other's personalities, accept their imperfections, and make each
+            other happy. This season reminds me that sometimes the best
+            relationships begin with friendship and that love is not always
+            something we expect.
+          </p>
+        </article>
+
+        <!-- Season 6 -->
+        <article class="post-card" id="season6">
+          <h2>Season 6 – The One with the Proposal</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Chandler proposing to Monica.</span
+          >
+
+          <video controls class="post-media">
+            <source src="video/season6.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p>
+            My favorite moment in Season 6 is when Chandler finally proposes to
+            Monica. This is one of the sweetest and most emotional scenes in the
+            entire sitcom because it shows how much their relationship has
+            grown.
+          </p>
+          <p>
+            What makes the proposal special is that Chandler, who is usually
+            known for making jokes and avoiding serious emotions, finally
+            expresses his love in a meaningful way. Monica is also emotional
+            because she realizes how important their relationship has become.
+          </p>
+          <p>
+            I love this scene because it shows a different side of Chandler.
+            Behind his humor and sarcastic personality, he is someone who deeply
+            cares about the people he loves. This moment reminds me that love is
+            not about finding a perfect person. It is about finding someone who
+            accepts you, supports you, and chooses to stay with you through
+            life's challenges.
+          </p>
+        </article>
+
+        <!-- Season 7 -->
+        <article class="post-card" id="season7">
+          <h2>Season 7 – The One with Monica and Chandler's Wedding</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Monica and Chandler finally getting
+            married.</span
+          >
+
+          <img src="image/season7.png" alt="Season 7 Moment" class="post-media" />
+
+          <p>
+            Season 7 is special because it focuses on Monica and Chandler
+            preparing for their wedding. After everything they have experienced
+            together, they finally get the chance to celebrate their love.
+          </p>
+          <p>
+            My favorite moment is their wedding ceremony. Seeing them surrounded
+            by their closest friends and family makes the scene heartwarming. It
+            is especially meaningful because viewers have watched their
+            relationship grow from friendship into a serious commitment.
+          </p>
+          <p>
+            I also enjoy the funny moments during their wedding preparations
+            because Monica wants everything to be perfect, while Chandler
+            sometimes becomes nervous about the responsibilities of marriage.
+            For me, this season shows that love is not only about romantic
+            moments. It is also about patience, understanding, and accepting
+            each other's differences.
+          </p>
+        </article>
+
+        <!-- Season 8 -->
+        <article class="post-card" id="season8">
+          <h2>Season 8 – The One Where Rachel Has a Baby</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Rachel finally giving birth to Emma.</span
+          >
+
+          <img src="image/season8.png" alt="Season 8 Moment" class="post-media" />
+
+          <p>
+            My favorite moment in Season 8 is when Rachel gives birth to her
+            daughter, Emma. This is an important moment because it marks a
+            completely new chapter in Rachel's life.
+          </p>
+          <p>
+            Throughout the season, viewers see Rachel experience the challenges
+            of pregnancy while trying to manage her career and personal
+            relationships. Although she sometimes feels overwhelmed, she slowly
+            learns to accept her new responsibilities.
+          </p>
+          <p>
+            I love this moment because it shows how much Rachel has changed
+            since the first season. She started as someone who depended on her
+            family's money, but over time, she became independent and learned
+            how to take care of herself. Now, she is facing one of the biggest
+            responsibilities of her life: becoming a mother. This season reminds
+            me that growing up means accepting changes and learning to become
+            stronger, even when things feel difficult.
+          </p>
+        </article>
+
+        <!-- Season 9 -->
+        <article class="post-card" id="season9">
+          <h2>Season 9 – The One with the Fertility Test</h2>
+          <span class="episode-title"
+            >My Favorite Moment: Monica and Chandler deciding to build a
+            family.</span
+          >
+
+          <img src="image/season9.png" alt="Season 9 Moment" class="post-media" />
+          <video controls class="post-media">
+            <source src="video/season9.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p>
+            My favorite storyline in Season 9 is Monica and Chandler's journey
+            toward becoming parents. After getting married, they begin thinking
+            about having a family of their own. However, they discover that
+            having children may be more difficult than they expected.
+          </p>
+          <p>
+            I find their storyline emotional because it shows a more serious
+            side of their relationship. They have to face an unexpected
+            challenge, but instead of giving up, they support each other and
+            explore other ways to become parents.
+          </p>
+          <p>
+            I love how this season shows that family is not only about having
+            biological children. It is also about love, commitment, and being
+            willing to care for someone. Their journey reminds me that life does
+            not always happen according to our plans. Sometimes, we need to
+            accept a different path to find the happiness we are looking for.
+          </p>
+        </article>
+
+        <!-- Season 10 -->
+        <article class="post-card" id="season10">
+          <h2>
+            Season 10 – The Last One: The End of an Era, but Forever Friends
+          </h2>
+          <span class="episode-title"
+            >My Favorite Moment: The six friends saying goodbye to Monica and
+            Chandler's apartment.</span
+          >
+
+          <video controls class="post-media">
+            <source src="video/season10.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p>
+            Season 10 is definitely one of the most emotional seasons of Friends
+            for me because it marks the end of a journey that viewers have
+            followed for ten years. After watching the six characters experience
+            so many funny, romantic, and heartbreaking moments, it is difficult
+            not to feel emotional knowing that everything is finally coming to
+            an end.
+          </p>
+          <p>
+            My favorite moment is the final scene when Monica and Chandler
+            prepare to move out of their apartment with their newborn twins.
+            Seeing the apartment empty makes the ending feel even more
+            emotional. Another moment I love is when the six friends leave their
+            apartment keys on the counter and decide to go to Central Perk for
+            one last cup of coffee.
+          </p>
+          <p>
+            For me, the greatest lesson from Season 10 is that life is full of
+            changes. People grow up, move to different places, start families,
+            and follow their dreams. At the end of the day, FRIENDS reminds us
+            that home is not always a place. Sometimes, home is the people who
+            make us feel loved, accepted, and happy.
+          </p>
+        </article>
+      </main>
+
+      <!-- Right Aside -->
+      <aside class="right-sidebar">
+        <div class="spotify-container">
+          <iframe
+            data-testid="embed-iframe"
+            style="border-radius: 16px"
+            src="https://open.spotify.com/embed/playlist/7sfsAupFz7Bw1aoLg9GB4h?utm_source=generator&si=aa0ec13c2d844e23"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allowfullscreen=""
+            allow="
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              fullscreen;
+              picture-in-picture;
+            "
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="aside-card">
+          <h3>Currently Watching</h3>
+          <p style="font-size: 0.85rem; color: #444">
+            Re-watching Central Perk episodes for web dev inspiration and cozy
+            comfort vibes. ♡
+          </p>
+        </div>
+        <!--  Friends Quote  Widget -->
+        <div class="aside-card quote-widget-container">
+          <h3>Friends Quote</h3>
+          <div class="quote-display-box" id="quote-box">
+            <p class="quote-text" id="quote-text">"Pivot! Pivot! PIVOT!"</p>
+            <span class="quote-author" id="quote-author">— Ross Geller</span>
+          </div>
+          <button class="draw-quote-btn" onclick="drawNewQuote()">Draw</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- JavaScript for Poll & Quote Generator -->
+    <script>
+      // Poll Script
+      let votes = [0, 0, 0];
+
+      function castVote(idx) {
+        votes[idx]++;
+        showResults();
+      }
+
+      function showResults() {
+        const total = votes.reduce((a, b) => a + b, 0);
+        document.getElementById("poll-options").style.display = "none";
+        document.getElementById("poll-results").style.display = "block";
+        votes.forEach((v, i) => {
+          const pct = total > 0 ? Math.round((v / total) * 100) : 0;
+          document.getElementById(`bar${i}`).style.width = pct + "%";
+          document.getElementById(`pct${i}`).innerText = pct + "%";
+        });
+      }
+
+      function resetPoll() {
+        document.getElementById("poll-options").style.display = "block";
+        document.getElementById("poll-results").style.display = "none";
+      }
+
+      // Quote Generator Script
+      const friendsQuotes = [
+        { text: '"Pivot! Pivot! PIVOT!"', author: "— Ross Geller" },
+        { text: '"How you doin\'?"', author: "— Joey Tribbiani" },
+        { text: '"We were on a break!"', author: "— Ross Geller" },
+        {
+          text: '"They don\'t know that we know they know we know."',
+          author: "— Phoebe Buffay",
+        },
+        {
+          text: '"Welcome to the real world. It sucks. You\'re gonna love it!"',
+          author: "— Monica Geller",
+        },
+        {
+          text: '"I\'m not great at the advice. Can I interest you in a sarcastic comment?"',
+          author: "— Chandler Bing",
+        },
+        {
+          text: '"Smelly cat, smelly cat, what are they feeding you?"',
+          author: "— Phoebe Buffay",
+        },
+        {
+          text: "\"It's like all my life everybody's told me, 'You're a shoe! You're a shoe! You're a shoe!'\"",
+          author: "— Rachel Green",
+        },
+      ];
+
+      function drawNewQuote() {
+        const randomIndex = Math.floor(Math.random() * friendsQuotes.length);
+        const selected = friendsQuotes[randomIndex];
+
+        document.getElementById("quote-text").innerText = selected.text;
+        document.getElementById("quote-author").innerText = selected.author;
+      }
+    </script>
+  </body>
+</html>

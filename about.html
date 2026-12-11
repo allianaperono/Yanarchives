@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yanarchives - About</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Quicksand:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="blog.css" />
+    <style>
+      .about-container {
+        background-color: #f3cbb0;
+        border-radius: 28px;
+        padding: 30px;
+        width: 100%;
+        max-width: 1050px;
+        display: grid;
+        grid-template-columns: 420px 1fr;
+        gap: 30px;
+        align-items: center;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+        margin: 0 auto;
+      }
+
+      .about-image-wrapper {
+        width: 100%;
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .about-image-wrapper img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 16px;
+      }
+
+      .about-content-card {
+        background: #ffffff;
+        border-radius: 24px;
+        padding: 35px 30px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .about-content-card h2 {
+        font-family: "Architects Daughter", cursive, sans-serif;
+        font-size: 2rem;
+        font-weight: 700;
+        color: #1a1a1a;
+        text-align: center;
+        margin-bottom: 5px;
+        letter-spacing: 1px;
+      }
+
+      .about-content-card p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+        color: #444;
+      }
+
+   /*  MOBILE MEDIA */
+    @media (max-width: 850px) {
+      .about-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 20px;
+      }
+
+      .about-content-card {
+        padding: 25px 20px;
+      }
+
+      .about-content-card h2 {
+        font-size: 1.6rem;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <!-- Top Header Section -->
+    <header class="header-section">
+      <h1 class="site-title">Yanarchives</h1>
+      <p class="subtitle">
+        Friends is one of the most iconic sitcoms in television history. The
+        series follows six friends—Rachel, Ross, Monica, Chandler, Joey, and
+        Phoebe—as they navigate friendship, love, careers, family, and everyday
+        challenges in New York City. Across 10 seasons, the show delivers
+        unforgettable moments, hilarious situations, and meaningful lessons
+        about life and friendship. •.˚
+      </p>
+    </header>
+
+    <div class="image-tabs">
+      <a href="home1.html">
+        <img src="image/home_icon.png" alt="Home" />
+        <span>home</span>
+      </a>
+
+      <a href="blog1.html">
+        <img src="image/article_icon.png" alt="Article" />
+        <span>articles</span>
+      </a>
+
+      <a href="about.html">
+        <img src="image/about_icon.png" alt="About" />
+        <span>about</span>
+      </a>
+    </div>
+
+    <div class="about-container">
+      <!-- Left Column-->
+      <div class="about-image-wrapper">
+        <img
+          src="https://i.pinimg.com/1200x/88/79/c5/8879c50c78975d5090a21f2971ae4e9a.jpg"
+          alt="Friends Characters Illustration"
+        />
+      </div>
+
+      <!-- Right Column-->
+      <main class="about-content-card">
+        <h2>ABOUT THEM</h2>
+        <p>
+          Welcome to <strong>Yanarchives</strong>! This space is dedicated to
+          celebrating the timeless comfort, humor, and heart of the legendary
+          sitcom <em>Friends</em>. Across ten seasons of iconic moments, coffee
+          breaks at Central Perk, and unforgettable life lessons, this archive
+          captures why these six characters feel like home.
+        </p>
+        <p>
+          Whether it's dissecting Ross and Rachel's endless back-and-forth,
+          laughing over Monica and Chandler's secret romance, or enjoying cozy
+          TV marathons, this digital scrapbook brings all those cherished
+          memories together in one warm, aesthetic corner of the web. ♡
+        </p>
+      </main>
+    </div>
+  </body>
+</html>
